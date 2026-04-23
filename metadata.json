@@ -1,0 +1,12 @@
+{
+  "name": "Remix: Bestlady Boutique",
+  "description": "A premium beauty and salon supply boutique located in Kitale, specializing in high-quality hair products, nail supplies, skincare, and salon equipment.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI-powered product recommendations",
+    "WhatsApp order integration",
+    "Product catalog management"
+  ]
+}
